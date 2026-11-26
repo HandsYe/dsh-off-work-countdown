@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Off-work countdown",
+    "description": "Shows a draggable floating off-work countdown, set to 18:00 on weekdays by default. Customize the time, workdays, and window position. Preferences stay in this browser and no network requests are made."
+  }
+}

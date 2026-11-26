@@ -1,0 +1,4 @@
+- insert:
+    - id: off-work-countdown
+      name: '@handsye/off-work-countdown'
+      config: {}
