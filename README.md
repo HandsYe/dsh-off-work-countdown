@@ -22,7 +22,9 @@ Install from the GitHub repository with DeepSeek Harness:
 dsh plugin add https://github.com/HandsYe/dsh-off-work-countdown
 ```
 
-Then enable **Off-work Countdown / 下班倒计时** in the plugin manager.
+Installing the bundle activates it right away in the profile — no separate enable step is needed.
+
+安装即自动加入 profile 并激活，无需单独的开启步骤。
 
 ## Usage / 使用
 
