@@ -1,10 +1,10 @@
 window.__ModuleLoader__.load({
-  id: '@local/off-work-countdown',
+  id: '@handsye/off-work-countdown',
   factory(require) {
     const React = require('react');
     const { createPortal } = require('react-dom');
     const h = React.createElement;
-    const PACKAGE_NAME = '@local/off-work-countdown';
+    const PACKAGE_NAME = '@handsye/off-work-countdown';
     const LOCALE_NS = 'off-work-countdown';
     const STORAGE_KEY = 'dsh-off-work-countdown:settings:v1';
     const POSITION_KEY = 'dsh-off-work-countdown:position:v1';

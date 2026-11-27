@@ -4,6 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
+const manifest = require('../package.json');
+
 function loadClient() {
   let definition;
   const context = {
@@ -16,11 +18,13 @@ function loadClient() {
   };
   const source = fs.readFileSync(path.join(__dirname, '..', 'client.js'), 'utf8');
   vm.runInNewContext(source, context, { filename: 'client.js' });
-  assert.equal(definition.id, '@local/off-work-countdown');
-  return definition.factory((id) => {
+  assert.equal(definition.id, manifest.name);
+  const module = definition.factory((id) => {
     if (id === 'react-dom') return { createPortal() {} };
     return { createElement() {} };
-  })._test;
+  });
+  assert.equal(module.name, manifest.name);
+  return module._test;
 }
 
 const logic = loadClient();
